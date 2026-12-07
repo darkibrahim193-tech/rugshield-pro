@@ -1,8 +1,6 @@
 from rugshield.analyzers.holders import holder_stats
 from rugshield.analyzers.honeypot import parse_honeypot_response
-from rugshield.analyzers.liquidity import (filter_pairs,
-                                           locked_lp_percent,
-                                           normalize_percent_value)
+from rugshield.analyzers.liquidity import filter_pairs, locked_lp_percent, normalize_percent_value
 
 TOKEN = "0xdAC17F958D2ee523a2206206994597C13D831ec7"
 PAIR = "0x0d4a11d5eeaac28ec3f61d100daf4d40471f1852"

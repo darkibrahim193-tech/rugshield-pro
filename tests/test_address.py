@@ -1,8 +1,12 @@
 import pytest
 
-from rugshield.utils import (function_selector, is_valid_address,
-                             keccak256, to_checksum_address,
-                             validate_address)
+from rugshield.utils import (
+    function_selector,
+    is_valid_address,
+    keccak256,
+    to_checksum_address,
+    validate_address,
+)
 
 
 def test_keccak256_empty_vector():

@@ -1,6 +1,8 @@
-from rugshield.analyzers.source import (analyze_source_patterns,
-                                        extract_functions,
-                                        extract_source_text)
+from rugshield.analyzers.source import (
+    analyze_source_patterns,
+    extract_functions,
+    extract_source_text,
+)
 
 DANGEROUS = """
 contract ScamToken {

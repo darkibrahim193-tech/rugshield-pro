@@ -1,6 +1,12 @@
 from rugshield.models import ModuleResult
-from rugshield.scoring import (breakdown, confidence_for, coverage_percent,
-                               level_for_score, make_finding, score_modules)
+from rugshield.scoring import (
+    breakdown,
+    confidence_for,
+    coverage_percent,
+    level_for_score,
+    make_finding,
+    score_modules,
+)
 
 
 def module(name, status, points_list):

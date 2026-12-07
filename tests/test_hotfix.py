@@ -4,8 +4,7 @@ Each test reproduces a bug found by auditing the Pro build, so the
 bug cannot silently return.
 """
 
-from rugshield.analyzers.honeypot import honeypot_verdict, \
-    parse_honeypot_response
+from rugshield.analyzers.honeypot import honeypot_verdict, parse_honeypot_response
 from rugshield.analyzers.liquidity import filter_pairs
 from rugshield.analyzers.source import analyze_source_patterns
 from rugshield.cache import ScanCache

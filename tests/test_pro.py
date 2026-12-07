@@ -1,15 +1,12 @@
 import json
 
 from rugshield.analyzers.base import BaseAnalyzer, FunctionAnalyzer
-from rugshield.analyzers.bytecode import (match_scam_patterns,
-                                          walk_bytecode)
-from rugshield.analyzers.deployer import (count_contract_creations,
-                                          find_funding_source)
+from rugshield.analyzers.bytecode import match_scam_patterns, walk_bytecode
+from rugshield.analyzers.deployer import count_contract_creations, find_funding_source
 from rugshield.cache import ScanCache
 from rugshield.cli import score_changes
 from rugshield.config import get_chain
-from rugshield.integrations.telegram_bot import (format_rugcheck_reply,
-                                                parse_rugcheck_args)
+from rugshield.integrations.telegram_bot import format_rugcheck_reply, parse_rugcheck_args
 from rugshield.models import ModuleResult, ScanResult
 from rugshield.reports import render_markdown, render_sarif
 from rugshield.scoring import make_finding
