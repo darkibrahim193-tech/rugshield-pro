@@ -6,19 +6,16 @@ from __future__ import annotations
 import logging
 from datetime import datetime, timezone
 
-from .analyzers import (bytecode, deployer, honeypot, holders, liquidity,
-                        ownership, source)
+from .analyzers import bytecode, deployer, holders, honeypot, liquidity, ownership, source
 from .analyzers.base import FunctionAnalyzer, discover_plugins
 from .cache import ScanCache
-from .weights import current_weights, load_weights
-from .clients import ApiError, ExplorerClient, HttpClient, RpcClient, \
-    fetch_goplus
+from .clients import ApiError, ExplorerClient, HttpClient, RpcClient, fetch_goplus
 from .config import get_chain, load_env
 from .context import ScanContext
 from .models import ModuleResult, ScanResult
-from .scoring import (confidence_for, coverage_percent, level_for_score,
-                      make_finding, score_modules)
+from .scoring import confidence_for, coverage_percent, level_for_score, make_finding, score_modules
 from .utils import validate_address
+from .weights import current_weights, load_weights
 
 log = logging.getLogger("rugshield")
 

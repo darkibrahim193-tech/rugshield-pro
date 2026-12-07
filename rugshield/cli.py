@@ -20,9 +20,15 @@ from . import __version__
 from .banner import print_banner
 from .config import CHAINS
 from .models import ScanResult
-from .reports import (print_console, render_html, render_json,
-                      render_markdown, render_pdf, render_plain,
-                      render_sarif)
+from .reports import (
+    print_console,
+    render_html,
+    render_json,
+    render_markdown,
+    render_pdf,
+    render_plain,
+    render_sarif,
+)
 from .scanner import scan
 from .utils import validate_address
 
