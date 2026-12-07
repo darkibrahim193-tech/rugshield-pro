@@ -1,0 +1,9 @@
+# Optional extras for RUGSHIELD Pro.
+# REST API mode (rugshield.integrations.api):
+fastapi>=0.110
+uvicorn>=0.29
+# PDF reports (--format pdf):
+reportlab>=4.0
+# Telegram bot hosting (the /rugcheck helper itself needs no library;
+# this is only for running a bot that hosts it):
+python-telegram-bot>=21.0

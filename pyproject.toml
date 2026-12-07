@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rugshield"
+version = "3.0.6"
+description = "RUGSHIELD Pro - Smart Contract Rug-Pull Detector by DARK IBRAHIM"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "DARK IBRAHIM" }]
+requires-python = ">=3.9"
+dependencies = [
+    "requests>=2.31",
+    "rich>=13.0",
+    "jinja2>=3.1",
+    "python-dotenv>=1.0",
+    "pyyaml>=6.0",
+]
+
+[project.scripts]
+rugshield = "rugshield.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/darkibrahim193-tech"
+
+[tool.setuptools.packages.find]
+include = ["rugshield*"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py39"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
