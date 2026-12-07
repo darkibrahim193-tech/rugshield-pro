@@ -1,0 +1,122 @@
+# RUGSHIELD Pro risk weights.
+# Each finding adds this many points to the 0-100 risk score.
+# Edit freely, or pass your own file with:  --config my-weights.yaml
+# Keys are the finding's weight_key (slug of its title by default).
+
+weights:
+  # Contract basics
+  contract_code_present: 0
+  no_contract_code_at_this_address: 30
+  could_not_reach_the_blockchain_rpc: 10
+  does_not_answer_like_an_erc_20_token: 10
+  token_metadata_check_unavailable: 5
+  module_unavailable: 5
+
+  # Source code
+  source_code_verified: 0
+  source_code_not_verified: 25
+  source_code_check_unavailable: 10
+  source_verified_pattern_analysis_limited: 8
+  proxy_upgradeable_contract: 10
+  mint_owner: 12
+  mint_public: 10
+  burn_owner: 5
+  burn_public: 2
+  pause_owner: 9
+  pause_public: 7
+  blacklist_owner: 13
+  blacklist_public: 11
+  whitelist_owner: 6
+  whitelist_public: 4
+  max_limits_owner: 7
+  max_limits_public: 5
+  withdraw_owner: 13
+  withdraw_public: 9
+  trading_switch_owner: 11
+  trading_switch_public: 9
+  upgrade_owner: 12
+  upgrade_public: 10
+  owner_can_change_tax_no_visible_cap: 14
+  owner_can_change_tax_capped: 7
+  owner_can_raise_tax_above_25: 16
+  selfdestruct_present: 15
+  delegatecall_present: 8
+  possible_honeypot_transfer_restrictions: 12
+  no_dangerous_owner_functions_detected: 0
+
+  # Bytecode
+  bytecode_dangerous_selectors: 10
+  bytecode_selfdestruct_opcode: 15
+  bytecode_delegatecall_opcode: 8
+  bytecode_callcode_opcode: 10
+  bytecode_scam_pattern_match: 18
+  bytecode_check_unavailable: 5
+  bytecode_no_dangerous_patterns: 0
+
+  # Ownership
+  ownership_renounced: 0
+  owner_is_a_contract: 2
+  single_wallet_owns_the_contract: 8
+  owner_type_could_not_be_verified: 4
+  owner_could_not_be_determined: 4
+  ownership_check_unavailable: 5
+  contract_age_lt_1d: 10
+  contract_age_lt_7d: 8
+  contract_age_lt_30d: 4
+  contract_age_old: 0
+
+  # Deployer intelligence
+  serial_deployer_many_contracts: 10
+  serial_deployer_several_contracts: 6
+  serial_deployer_some_contracts: 3
+  deployer_funded_by_risky_address: 12
+  deployer_or_owner_on_risky_list: 15
+  deployer_check_unavailable: 4
+  deployer_no_red_flags: 0
+
+  # Liquidity
+  no_dex_liquidity_pool_found: 20
+  liquidity_check_unavailable: 8
+  liquidity_tiny: 15
+  liquidity_small: 10
+  liquidity_medium: 5
+  liquidity_deep: 0
+  liquidity_ratio_very_low: 12
+  liquidity_ratio_low: 8
+  liquidity_ratio_medium: 4
+  liquidity_ratio_healthy: 0
+  liquidity_pool_is_less_than_a_day_old: 8
+  liquidity_pool_is_less_than_a_week_old: 4
+  liquidity_lock_burn_status_unknown: 5
+  lp_locked_high: 0
+  lp_locked_partial: 3
+  lp_locked_low: 6
+  liquidity_not_locked_or_burned: 10
+
+  # Holders
+  top10_gt50: 15
+  top10_gt35: 10
+  top10_gt25: 5
+  top10_ok: 0
+  largest_holder_gt20: 8
+  holder_distribution_unavailable: 6
+  owner_balance_gt20: 12
+  owner_balance_gt10: 8
+  owner_balance_gt5: 4
+  creator_balance_gt20: 10
+  creator_balance_gt10: 6
+  creator_balance_gt5: 3
+  very_few_holders: 6
+  small_holder_base: 3
+
+  # Honeypot simulation
+  honeypot_detected_by_simulation: 40
+  buy_sell_simulation_passed: 0
+  honeypot_flagged_by_goplus: 35
+  cannot_sell_all_goplus: 15
+  sell_simulation_unavailable: 5
+  tax_gt25: 20
+  tax_gt10: 12
+  tax_gt5: 6
+  tax_small: 2
+  tax_zero: 0

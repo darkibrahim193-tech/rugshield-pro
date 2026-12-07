@@ -1,0 +1,1 @@
+{"addresses":[],"description":"User-editable list of known mixer / high-risk addresses. RUGSHIELD checks whether the deployer was funded by, or is, one of these addresses. This is a heuristic signal only. The list ships empty on purpose: add addresses you have verified yourself, in lowercase, with a label."}
